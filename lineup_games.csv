@@ -348,3 +348,4 @@ fetched_at,date,game_id,start,home,away,lineup_ready,home_starter,away_starter
 2026-12-02T15:51:09+00:00,2026-12-02,2701501,2026-12-02T16:30:00Z,Pelicans,TPS,1,Jussi Olkinuora,Markus Ruusu
 2026-12-02T15:51:09+00:00,2026-12-02,2701502,2026-12-02T16:30:00Z,Jokerit,Sport,1,Tomi Karhunen,Masi Härkönen
 2026-12-03T10:21:21+00:00,2026-12-03,2701503,2026-12-03T16:30:00Z,Tappara,JYP,0,,
+2026-12-03T11:21:55+00:00,2026-12-03,2701503,2026-12-03T16:30:00Z,Tappara,JYP,1,Christian Heljanko,Oskari Setänen
