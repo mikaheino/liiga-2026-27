@@ -75,8 +75,8 @@ snapshot_date,game_id,home_team,away_team,base_p_home_win,p_home_reg,p_away_reg,
 2026-12-02,2701501,Pelicans,TPS,0.57114,0.454978,0.309791,0.235232,0.577298,"Puuttuu kokoonpanosta: Pelicans – Hampus Falk, Oskars Batna · TPS – Arttu Tuhkala, Joona Ikonen; MV Olkinuora -0.15; MV Ruusu -0.20"
 2026-12-02,2701502,Jokerit,Sport,0.627359,0.514322,0.260789,0.224889,0.631264,"Puuttuu kokoonpanosta: Jokerit – Jere Henriksson, Oskari Manninen, Patrik Virta · Sport – George Diaco, Samuel Timonen; MV Karhunen -0.01; MV Härkönen +0.05"
 2026-12-03,2701503,Tappara,JYP,0.508319,0.365829,0.405317,0.228854,0.484833,"Pelikielto: Tappara – Joachim Blichfeld; Puuttuu kokoonpanosta: Tappara – Michael Lindqvist · JYP – Arvid Costmar, Daniel Torgersson; MV Heljanko +0.10; MV Setänen -0.02"
-2026-12-04,2701504,Jukurit,SaiPa,0.453988,0.333887,0.427818,0.238295,0.453988,
-2026-12-04,2701505,Lukko,Kärpät,0.687068,0.563469,0.207751,0.22878,0.682435,"Poissa: Lukko – Lenni Hämäläinen, Santeri Virtanen"
-2026-12-04,2701506,TPS,Ässät,0.552933,0.432839,0.32888,0.238281,0.552933,
-2026-12-04,2701507,Sport,KalPa,0.450903,0.330927,0.43835,0.230723,0.450903,
-2026-12-04,2701508,HIFK,KooKoo,0.662093,0.542923,0.227905,0.229172,0.662093,
+2026-12-04,2701504,Jukurit,SaiPa,0.453988,0.330881,0.429459,0.23966,0.45167,"Puuttuu kokoonpanosta: Jukurit – Aaro Chrons, Niko Korkola, Viljam Sandvik · SaiPa – Patrik Siikanen; MV Myrenberg +0.00; MV Piiroinen +0.11"
+2026-12-04,2701505,Lukko,Kärpät,0.687068,0.55597,0.213772,0.230258,0.675704,"Poissa: Lukko – Lenni Hämäläinen, Santeri Virtanen; Puuttuu kokoonpanosta: Lukko – Nuutti Viitasalo, Topias Haapanen · Kärpät – Samuli Ratinen; MV Raanta +0.01; MV Rubin +0.11"
+2026-12-04,2701506,TPS,Ässät,0.552933,0.419038,0.344003,0.236958,0.538465,Puuttuu kokoonpanosta: TPS – Kasper Pikkarainen · Ässät – Petteri Nikkilä; MV Ruusu -0.20; MV Bednar +0.02
+2026-12-04,2701507,Sport,KalPa,0.450903,0.337285,0.432205,0.23051,0.45715,MV Härkönen +0.05; MV Korhonen -0.05
+2026-12-04,2701508,HIFK,KooKoo,0.662093,0.535018,0.234687,0.230295,0.651087,"Puuttuu kokoonpanosta: HIFK – Atte Joki, Lukas Pilö · KooKoo – Arttu Pelli, Kim Nousiainen, Niklas Nykyri; MV Juel +0.01; MV Randelin +0.14"
