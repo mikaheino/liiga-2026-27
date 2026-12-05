@@ -391,3 +391,10 @@ fetched_at,date,game_id,start,home,away,lineup_ready,home_starter,away_starter
 2026-12-05T12:21:18+00:00,2026-12-05,2701514,2026-12-05T15:00:00Z,SaiPa,Jukurit,1,Kari Piiroinen,Matthieu Herpin
 2026-12-05T12:21:18+00:00,2026-12-05,2701513,2026-12-05T16:30:00Z,Pelicans,Jokerit,1,Jussi Olkinuora,Tomi Karhunen
 2026-12-05T12:21:18+00:00,2026-12-05,2701515,2026-12-05T16:30:00Z,Ässät,KalPa,1,Jan Bednar,Stefanos Lekkas
+2026-12-05T14:21:19+00:00,2026-12-05,2701509,2026-12-05T15:00:00Z,HPK,Tappara,1,Kim Saarinen,Christian Heljanko
+2026-12-05T14:21:19+00:00,2026-12-05,2701510,2026-12-05T15:00:00Z,JYP,Ilves,1,Oskari Salminen,Mantas Armalis
+2026-12-05T14:21:19+00:00,2026-12-05,2701511,2026-12-05T15:00:00Z,KooKoo,K-Espoo,1,Eetu Randelin,Sami Rajaniemi
+2026-12-05T14:21:19+00:00,2026-12-05,2701512,2026-12-05T15:00:00Z,Lukko,Kärpät,1,Daniel Salonen,Niklas Rubin
+2026-12-05T14:21:19+00:00,2026-12-05,2701514,2026-12-05T15:00:00Z,SaiPa,Jukurit,1,Kari Piiroinen,Matthieu Herpin
+2026-12-05T14:21:19+00:00,2026-12-05,2701513,2026-12-05T16:30:00Z,Pelicans,Jokerit,1,Jussi Olkinuora,Tomi Karhunen
+2026-12-05T14:21:19+00:00,2026-12-05,2701515,2026-12-05T16:30:00Z,Ässät,KalPa,1,Jan Bednar,Stefanos Lekkas
