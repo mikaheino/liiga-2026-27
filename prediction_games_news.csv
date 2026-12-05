@@ -80,10 +80,10 @@ snapshot_date,game_id,home_team,away_team,base_p_home_win,p_home_reg,p_away_reg,
 2026-12-04,2701506,TPS,Ässät,0.552933,0.419038,0.344003,0.236958,0.538465,Puuttuu kokoonpanosta: TPS – Kasper Pikkarainen · Ässät – Petteri Nikkilä; MV Ruusu -0.20; MV Bednar +0.02
 2026-12-04,2701507,Sport,KalPa,0.450903,0.337285,0.432205,0.23051,0.45715,MV Härkönen +0.05; MV Korhonen -0.05
 2026-12-04,2701508,HIFK,KooKoo,0.662093,0.535018,0.234687,0.230295,0.651087,"Puuttuu kokoonpanosta: HIFK – Atte Joki, Lukas Pilö · KooKoo – Arttu Pelli, Kim Nousiainen, Niklas Nykyri; MV Juel +0.01; MV Randelin +0.14"
-2026-12-05,2701509,HPK,Tappara,0.4479,0.330788,0.436847,0.232365,0.4479,
-2026-12-05,2701510,JYP,Ilves,0.489017,0.368354,0.399601,0.232045,0.489017,
-2026-12-05,2701511,KooKoo,K-Espoo,0.42256,0.302347,0.466475,0.231178,0.42256,
-2026-12-05,2701512,Lukko,Kärpät,0.698211,0.574595,0.196593,0.228812,0.693577,"Poissa: Lukko – Lenni Hämäläinen, Santeri Virtanen"
-2026-12-05,2701513,Pelicans,Jokerit,0.543667,0.426966,0.341484,0.23155,0.543667,
-2026-12-05,2701514,SaiPa,Jukurit,0.64853,0.525853,0.238229,0.235917,0.64853,
-2026-12-05,2701515,Ässät,KalPa,0.519335,0.396354,0.367145,0.2365,0.519335,
+2026-12-05,2701509,HPK,Tappara,0.4479,0.345758,0.418354,0.235888,0.464645,"Puuttuu kokoonpanosta: HPK – Oskari Kuusisto · Tappara – Michael Lindqvist, Ondrej Pavel; MV Saarinen +0.13; MV Heljanko +0.10"
+2026-12-05,2701510,JYP,Ilves,0.489017,0.366105,0.40056,0.233335,0.487439,"Puuttuu kokoonpanosta: JYP – Arvid Costmar · Ilves – Jarkko Parikka, Topias Hynninen; MV Salminen +0.03; MV Armalis +0.05"
+2026-12-05,2701511,KooKoo,K-Espoo,0.42256,0.318539,0.450592,0.23087,0.438591,"Puuttuu kokoonpanosta: KooKoo – Aleksi Pakaslahti, Niklas Nykyri, Verner Miettinen · K-Espoo – Juho Keinänen, Kristian Näkyvä, Niklas Peltomäki; MV Randelin +0.14; MV Rajaniemi -0.12"
+2026-12-05,2701512,Lukko,Kärpät,0.698211,0.561881,0.208026,0.230093,0.681529,"Poissa: Lukko – Lenni Hämäläinen, Santeri Virtanen; Puuttuu kokoonpanosta: Lukko – Jakub Floris, Mikael Ruohomaa; MV Salonen -0.00; MV Rubin +0.11"
+2026-12-05,2701513,Pelicans,Jokerit,0.543667,0.412101,0.357239,0.23066,0.528353,"Puuttuu kokoonpanosta: Pelicans – Oskars Batna · Jokerit – Jere Henriksson, Oskari Manninen; MV Olkinuora -0.15; MV Karhunen -0.01"
+2026-12-05,2701514,SaiPa,Jukurit,0.64853,0.542943,0.221448,0.235609,0.66546,"Puuttuu kokoonpanosta: Jukurit – Eemeli Saari, Niko Korkola, Thomas Olsen; MV Piiroinen +0.11; MV Herpin -0.01"
+2026-12-05,2701515,Ässät,KalPa,0.519335,0.391812,0.370838,0.23735,0.515234,"Puuttuu kokoonpanosta: Ässät – Balazs Sebok, Petteri Nikkilä · KalPa – Lasse Lappalainen; MV Bednar +0.02; MV Lekkas +0.04"
