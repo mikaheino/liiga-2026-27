@@ -420,3 +420,7 @@ fetched_at,date,game_id,start,home,away,lineup_ready,home_starter,away_starter
 2026-12-08T12:21:12+00:00,2026-12-08,2701517,2026-12-08T16:30:00Z,SaiPa,K-Espoo,1,Kari Piiroinen,Petteri Rimpinen
 2026-12-08T12:21:12+00:00,2026-12-08,2701518,2026-12-08T16:30:00Z,HIFK,Sport,1,Vili Varonen,Masi Härkönen
 2026-12-08T12:21:12+00:00,2026-12-08,2701519,2026-12-08T16:30:00Z,Tappara,Pelicans,1,Christian Heljanko,Jussi Olkinuora
+2026-12-08T14:21:19+00:00,2026-12-08,2701516,2026-12-08T16:30:00Z,JYP,TPS,1,Oskari Salminen,Markus Ruusu
+2026-12-08T14:21:19+00:00,2026-12-08,2701517,2026-12-08T16:30:00Z,SaiPa,K-Espoo,1,Kari Piiroinen,Petteri Rimpinen
+2026-12-08T14:21:19+00:00,2026-12-08,2701518,2026-12-08T16:30:00Z,HIFK,Sport,1,Vili Varonen,Masi Härkönen
+2026-12-08T14:21:19+00:00,2026-12-08,2701519,2026-12-08T16:30:00Z,Tappara,Pelicans,1,Christian Heljanko,Jussi Olkinuora
