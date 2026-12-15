@@ -506,3 +506,5 @@ fetched_at,date,game_id,start,home,away,lineup_ready,home_starter,away_starter
 2026-12-14T15:51:09+00:00,2026-12-14,2701540,2026-12-14T16:30:00Z,K-Espoo,Jukurit,1,Sami Rajaniemi,Jesper Myrenberg
 2026-12-15T10:21:14+00:00,2026-12-15,2701539,2026-12-15T16:30:00Z,Ilves,HPK,0,,
 2026-12-15T10:21:14+00:00,2026-12-15,2701541,2026-12-15T16:30:00Z,KooKoo,KalPa,0,,
+2026-12-15T12:21:25+00:00,2026-12-15,2701539,2026-12-15T16:30:00Z,Ilves,HPK,1,Christoffer Rifalk,Kim Saarinen
+2026-12-15T12:21:25+00:00,2026-12-15,2701541,2026-12-15T16:30:00Z,KooKoo,KalPa,1,Eetu Randelin,Stefanos Lekkas
