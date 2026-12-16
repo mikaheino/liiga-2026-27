@@ -524,3 +524,6 @@ fetched_at,date,game_id,start,home,away,lineup_ready,home_starter,away_starter
 2026-12-16T15:51:11+00:00,2026-12-16,2701543,2026-12-16T16:30:00Z,Sport,JYP,1,Masi Härkönen,Oskari Salminen
 2026-12-16T15:51:11+00:00,2026-12-16,2701544,2026-12-16T16:30:00Z,HIFK,Pelicans,1,Hugo Alnefelt,Patrik Bartosak
 2026-12-16T15:51:11+00:00,2026-12-16,2701545,2026-12-16T16:30:00Z,Jokerit,Lukko,1,Tomi Karhunen,Daniel Salonen
+2026-12-16T19:25:00+00:00,2026-12-16,2701543,2026-12-16T16:30:00Z,Sport,JYP,1,Masi Härkönen,Oskari Salminen
+2026-12-16T19:25:00+00:00,2026-12-16,2701544,2026-12-16T16:30:00Z,HIFK,Pelicans,1,Hugo Alnefelt,Patrik Bartosak
+2026-12-16T19:25:00+00:00,2026-12-16,2701545,2026-12-16T16:30:00Z,Jokerit,Lukko,1,Tomi Karhunen,Daniel Salonen
