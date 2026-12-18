@@ -117,9 +117,9 @@ snapshot_date,game_id,home_team,away_team,base_p_home_win,p_home_reg,p_away_reg,
 2026-12-16,2701545,Jokerit,Lukko,0.420821,0.302239,0.47142,0.226341,0.419936,"Poissa: Lukko – Lenni Hämäläinen, Santeri Virtanen; Puuttuu kokoonpanosta: Jokerit – Emil Kuusla; MV Karhunen -0.01; MV Salonen -0.00"
 2026-12-17,2701546,Ilves,KooKoo,0.698443,0.574546,0.185496,0.239959,0.695485,"Poissa: KooKoo – Devante Stephens; Puuttuu kokoonpanosta: Ilves – Jens Lööke, Lukas Jasek, Otto Latvala · KooKoo – Axel Holmström, Ville Meskanen; MV Armalis +0.05; MV Randelin +0.14"
 2026-12-17,2701547,Kärpät,K-Espoo,0.516,0.411558,0.355815,0.232627,0.532524,"Puuttuu kokoonpanosta: Kärpät – Kasper Soini, Veeti Ruotsalainen · K-Espoo – Mathias From, Miro Keskitalo; MV Rubin +0.11; MV Rimpinen +0.05"
-2026-12-18,2701548,Jukurit,Jokerit,0.534044,0.418779,0.352521,0.2287,0.534044,
-2026-12-18,2701549,JYP,Ässät,0.62309,0.502723,0.265801,0.231476,0.62309,
-2026-12-18,2701550,Pelicans,TPS,0.565671,0.443047,0.321137,0.235816,0.565671,
-2026-12-18,2701551,SaiPa,HPK,0.597056,0.477852,0.285631,0.236517,0.597056,
-2026-12-18,2701552,HIFK,Lukko,0.458378,0.344296,0.427555,0.228149,0.462934,"Poissa: Lukko – Lenni Hämäläinen, Santeri Virtanen"
-2026-12-18,2701553,Tappara,KalPa,0.640452,0.524198,0.252236,0.223566,0.640452,
+2026-12-18,2701548,Jukurit,Jokerit,0.534044,0.415772,0.355674,0.228554,0.530963,"Puuttuu kokoonpanosta: Jukurit – Aapo Kurri, Viljam Sandvik; MV Myrenberg +0.00; MV Eriksson Ek +0.05"
+2026-12-18,2701549,JYP,Ässät,0.62309,0.500404,0.267078,0.232518,0.621314,"Puuttuu kokoonpanosta: JYP – Juuso Puustinen, Sami Vatanen · Ässät – Balazs Sebok, Otso Ylitalo; MV Setänen -0.02; MV Taponen -0.05"
+2026-12-18,2701550,Pelicans,TPS,0.565671,0.450495,0.312587,0.236918,0.573692,"Puuttuu kokoonpanosta: Pelicans – Carl-Johan Lerby, Mikko Kousa · TPS – Jeremi Virtanen, Paavo Fugleberg; MV Bartosak +0.20; MV Mäkiniemi +0.05"
+2026-12-18,2701551,SaiPa,HPK,0.597056,0.475723,0.289478,0.234799,0.594062,"Puuttuu kokoonpanosta: SaiPa – Juuso Heikkilä, Ondrej Trejbal · HPK – Samuli Piipponen; MV Grigals -0.17; MV Crespin -0.20"
+2026-12-18,2701552,HIFK,Lukko,0.458378,0.341268,0.430711,0.228021,0.459839,"Poissa: Lukko – Lenni Hämäläinen, Santeri Virtanen; Puuttuu kokoonpanosta: HIFK – Aron Kiviharju; MV Väyrynen -0.05; MV Raanta +0.01"
+2026-12-18,2701553,Tappara,KalPa,0.640452,0.536507,0.240405,0.223088,0.652513,"Puuttuu kokoonpanosta: Tappara – Jyrki Jokipakka, Oliver Suvanto, Tommi Kivistö · KalPa – Jonne Tammela, Ville Ruotsalainen; MV Heljanko +0.10; MV Lekkas +0.04"
