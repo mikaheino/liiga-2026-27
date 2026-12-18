@@ -555,3 +555,9 @@ fetched_at,date,game_id,start,home,away,lineup_ready,home_starter,away_starter
 2026-12-18T14:21:25+00:00,2026-12-18,2701551,2026-12-18T16:30:00Z,SaiPa,HPK,1,Gustavs Grigals,Jacob Crespin
 2026-12-18T14:21:25+00:00,2026-12-18,2701552,2026-12-18T16:30:00Z,HIFK,Lukko,1,Max Väyrynen,Antti Raanta
 2026-12-18T14:21:25+00:00,2026-12-18,2701553,2026-12-18T17:30:00Z,Tappara,KalPa,1,Christian Heljanko,Stefanos Lekkas
+2026-12-18T15:43:05+00:00,2026-12-18,2701548,2026-12-18T16:30:00Z,Jukurit,Jokerit,1,Jesper Myrenberg,Olle Eriksson Ek
+2026-12-18T15:43:05+00:00,2026-12-18,2701549,2026-12-18T16:30:00Z,JYP,Ässät,1,Oskari Setänen,Roope Taponen
+2026-12-18T15:43:05+00:00,2026-12-18,2701550,2026-12-18T16:30:00Z,Pelicans,TPS,1,Patrik Bartosak,Eetu Mäkiniemi
+2026-12-18T15:43:05+00:00,2026-12-18,2701551,2026-12-18T16:30:00Z,SaiPa,HPK,1,Gustavs Grigals,Jacob Crespin
+2026-12-18T15:43:05+00:00,2026-12-18,2701552,2026-12-18T16:30:00Z,HIFK,Lukko,1,Max Väyrynen,Antti Raanta
+2026-12-18T15:43:05+00:00,2026-12-18,2701553,2026-12-18T17:30:00Z,Tappara,KalPa,1,Christian Heljanko,Stefanos Lekkas
