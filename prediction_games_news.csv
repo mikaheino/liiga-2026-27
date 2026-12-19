@@ -123,3 +123,9 @@ snapshot_date,game_id,home_team,away_team,base_p_home_win,p_home_reg,p_away_reg,
 2026-12-18,2701551,SaiPa,HPK,0.597056,0.475723,0.289478,0.234799,0.594062,"Puuttuu kokoonpanosta: SaiPa – Juuso Heikkilä, Ondrej Trejbal · HPK – Samuli Piipponen; MV Grigals -0.17; MV Crespin -0.20"
 2026-12-18,2701552,HIFK,Lukko,0.458378,0.341268,0.430711,0.228021,0.459839,"Poissa: Lukko – Lenni Hämäläinen, Santeri Virtanen; Puuttuu kokoonpanosta: HIFK – Aron Kiviharju; MV Väyrynen -0.05; MV Raanta +0.01"
 2026-12-18,2701553,Tappara,KalPa,0.640452,0.536507,0.240405,0.223088,0.652513,"Puuttuu kokoonpanosta: Tappara – Jyrki Jokipakka, Oliver Suvanto, Tommi Kivistö · KalPa – Jonne Tammela, Ville Ruotsalainen; MV Heljanko +0.10; MV Lekkas +0.04"
+2026-12-19,2701554,HPK,HIFK,0.509548,0.391858,0.374631,0.23351,0.509548,
+2026-12-19,2701555,KalPa,Tappara,0.457701,0.342458,0.428885,0.228657,0.457701,
+2026-12-19,2701556,KooKoo,Pelicans,0.490081,0.37027,0.399325,0.230406,0.490081,
+2026-12-19,2701557,Lukko,Ilves,0.573334,0.448307,0.319794,0.2319,0.568894,"Poissa: Lukko – Lenni Hämäläinen, Santeri Virtanen"
+2026-12-19,2701558,Sport,Kärpät,0.433012,0.317198,0.453012,0.22979,0.433012,
+2026-12-19,2701559,Ässät,K-Espoo,0.460626,0.340842,0.421491,0.237667,0.460626,
