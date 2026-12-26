@@ -132,3 +132,11 @@ snapshot_date,game_id,home_team,away_team,base_p_home_win,p_home_reg,p_away_reg,
 2026-12-20,2701560,Jokerit,SaiPa,0.45006,0.321649,0.45258,0.225772,0.43905,Puuttuu kokoonpanosta: Jokerit – Emil Kuusla; MV Karhunen -0.01; MV Piiroinen +0.11
 2026-12-21,2701542,TPS,Kärpät,0.499336,0.378668,0.389674,0.231658,0.495423,"Puuttuu kokoonpanosta: TPS – Jeremi Virtanen, Niklas Ylitalo, Oliver Lauridsen, Paavo Fugleberg, Veli-Matti Savinainen · Kärpät – Aleksi Matinmikko, Maxim Korpimäki; MV Mäkiniemi +0.05; MV Rubin +0.11"
 2026-12-21,2701561,Sport,Tappara,0.353195,0.235537,0.536696,0.227766,0.350331,"Puuttuu kokoonpanosta: Sport – Kalle Kangas, Valtteri Viljanen · Tappara – Niclas Almari, Oliver Suvanto; MV Härkönen +0.05; MV Heljanko +0.10"
+2026-12-26,2701562,Jukurit,SaiPa,0.409762,0.289637,0.47202,0.238342,0.409762,
+2026-12-26,2701563,KalPa,HIFK,0.473878,0.357825,0.411911,0.230264,0.473878,
+2026-12-26,2701564,K-Espoo,Pelicans,0.604253,0.482151,0.283038,0.234811,0.604253,
+2026-12-26,2701565,Kärpät,JYP,0.509788,0.392154,0.381625,0.226221,0.509788,
+2026-12-26,2701566,TPS,Ässät,0.545313,0.425195,0.336476,0.238328,0.545313,
+2026-12-26,2701567,Sport,Lukko,0.323666,0.212981,0.558191,0.228828,0.328311,"Poissa: Lukko – Lenni Hämäläinen, Santeri Virtanen"
+2026-12-26,2701568,Tappara,KooKoo,0.67105,0.552636,0.219644,0.22772,0.67105,
+2026-12-26,2701569,Jokerit,HPK,0.522761,0.403882,0.367505,0.228613,0.522761,
