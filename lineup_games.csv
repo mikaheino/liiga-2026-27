@@ -689,3 +689,7 @@ fetched_at,date,game_id,start,home,away,lineup_ready,home_starter,away_starter
 2026-12-29T14:21:22+00:00,2026-12-29,2701575,2026-12-29T16:30:00Z,HPK,TPS,1,Kim Saarinen,Eetu Mäkiniemi
 2026-12-29T14:21:22+00:00,2026-12-29,2701578,2026-12-29T16:30:00Z,Jokerit,K-Espoo,1,Olle Eriksson Ek,Sami Rajaniemi
 2026-12-29T14:21:22+00:00,2026-12-29,2701576,2026-12-29T16:30:00Z,Pelicans,KalPa,1,Patrik Bartosak,Stefanos Lekkas
+2026-12-29T15:51:04+00:00,2026-12-29,2701577,2026-12-29T15:30:00Z,Ässät,Jukurit,1,Roope Taponen,Jesper Myrenberg
+2026-12-29T15:51:04+00:00,2026-12-29,2701575,2026-12-29T16:30:00Z,HPK,TPS,1,Kim Saarinen,Eetu Mäkiniemi
+2026-12-29T15:51:04+00:00,2026-12-29,2701578,2026-12-29T16:30:00Z,Jokerit,K-Espoo,1,Olle Eriksson Ek,Sami Rajaniemi
+2026-12-29T15:51:04+00:00,2026-12-29,2701576,2026-12-29T16:30:00Z,Pelicans,KalPa,1,Patrik Bartosak,Stefanos Lekkas
