@@ -145,7 +145,7 @@ snapshot_date,game_id,home_team,away_team,base_p_home_win,p_home_reg,p_away_reg,
 2026-12-28,2701572,KooKoo,Kärpät,0.488852,0.357736,0.409416,0.232848,0.478817,"Puuttuu kokoonpanosta: KooKoo – Santeri Sulku, Ville Meskanen · Kärpät – Maxim Korpimäki, Samuli Ratinen; MV Randelin +0.14; MV Rubin +0.11"
 2026-12-28,2701573,Lukko,KalPa,0.675508,0.562289,0.211134,0.226577,0.680109,"Poissa: Lukko – Lenni Hämäläinen, Santeri Virtanen; Puuttuu kokoonpanosta: Lukko – Arttu Välilä · KalPa – Jaakko Rissanen, Lasse Lappalainen; MV Salonen -0.00; MV Korhonen -0.05"
 2026-12-28,2701574,SaiPa,Pelicans,0.622485,0.475066,0.287859,0.237075,0.594552,Puuttuu kokoonpanosta: Pelicans – Anton Kettunen; MV Grigals -0.17; MV Bartosak +0.20
-2026-12-29,2701575,HPK,TPS,0.585821,0.464282,0.30199,0.233728,0.585821,
-2026-12-29,2701576,Pelicans,KalPa,0.557104,0.434413,0.329643,0.235944,0.557104,
-2026-12-29,2701577,Ässät,Jukurit,0.501971,0.367829,0.391227,0.240943,0.49312,Pelikielto: Ässät – Johan Olofsson
-2026-12-29,2701578,Jokerit,K-Espoo,0.522878,0.403947,0.36734,0.228712,0.522878,
+2026-12-29,2701575,HPK,TPS,0.585821,0.480012,0.286186,0.233803,0.601589,"Puuttuu kokoonpanosta: TPS – Jeremi Virtanen, Oliver Lauridsen, Otto Paajanen, Paavo Fugleberg, Veli-Matti Savinainen, Vili Munkki; MV Saarinen +0.13; MV Mäkiniemi +0.05"
+2026-12-29,2701576,Pelicans,KalPa,0.557104,0.445767,0.317152,0.237081,0.569049,Puuttuu kokoonpanosta: Pelicans – Anton Kettunen · KalPa – Lasse Lappalainen; MV Bartosak +0.20; MV Lekkas +0.04
+2026-12-29,2701577,Ässät,Jukurit,0.501971,0.367258,0.391641,0.241101,0.492631,"Pelikielto: Ässät – Johan Olofsson; Puuttuu kokoonpanosta: Ässät – Ethan Prow · Jukurit – Alex Lintuniemi, Jiro Frilander, Luka Tiihonen; MV Taponen -0.05; MV Myrenberg +0.00"
+2026-12-29,2701578,Jokerit,K-Espoo,0.522878,0.417255,0.355021,0.227724,0.535671,"Puuttuu kokoonpanosta: K-Espoo – Atte Vikla, Joni Jurmo, Matti Järvinen; MV Eriksson Ek +0.05; MV Rajaniemi -0.12"
