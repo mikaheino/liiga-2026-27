@@ -149,8 +149,8 @@ snapshot_date,game_id,home_team,away_team,base_p_home_win,p_home_reg,p_away_reg,
 2026-12-29,2701575,HPK,TPS,0.585821,0.480012,0.286186,0.233803,0.601589,"Puuttuu kokoonpanosta: TPS – Jeremi Virtanen, Oliver Lauridsen, Otto Paajanen, Paavo Fugleberg, Veli-Matti Savinainen, Vili Munkki; MV Saarinen +0.13; MV Mäkiniemi +0.05"
 2026-12-29,2701576,Pelicans,KalPa,0.557104,0.445792,0.317125,0.237083,0.569075,"Puuttuu kokoonpanosta: Pelicans – Anton Kettunen · KalPa – Juuso Ketola, Lasse Lappalainen; MV Bartosak +0.20; MV Lekkas +0.04"
 2026-12-29,2701578,Jokerit,K-Espoo,0.522878,0.417255,0.355021,0.227724,0.535671,"Puuttuu kokoonpanosta: K-Espoo – Atte Vikla, Joni Jurmo, Matti Järvinen; MV Eriksson Ek +0.05; MV Rajaniemi -0.12"
-2026-12-30,2701579,JYP,Sport,0.684032,0.566038,0.20705,0.226912,0.684032,
-2026-12-30,2701580,KooKoo,Jokerit,0.477074,0.359093,0.41402,0.226887,0.477074,
-2026-12-30,2701581,Kärpät,Tappara,0.454651,0.338914,0.431448,0.229638,0.454651,
-2026-12-30,2701582,SaiPa,Lukko,0.538485,0.42696,0.342714,0.230326,0.543045,"Poissa: Lukko – Lenni Hämäläinen, Santeri Virtanen"
-2026-12-30,2701583,TPS,HPK,0.52712,0.407777,0.355432,0.236791,0.52712,
+2026-12-30,2701579,JYP,Sport,0.684032,0.552164,0.218183,0.229653,0.671584,"Puuttuu kokoonpanosta: JYP – Harri Pesonen, Juuso Puustinen · Sport – Charles Bertrand, Eetu Levänen; MV Salminen +0.03; MV Härkönen +0.05"
+2026-12-30,2701580,KooKoo,Jokerit,0.477074,0.367839,0.405161,0.227,0.485879,"Puuttuu kokoonpanosta: KooKoo – Kim Nousiainen, Niklas Nykyri; MV Randelin +0.14; MV Karhunen -0.01"
+2026-12-30,2701581,Kärpät,Tappara,0.454651,0.334546,0.434582,0.230872,0.450905,"Puuttuu kokoonpanosta: Kärpät – Samuli Ratinen · Tappara – Iivari Räsänen, Tommi Kivistö; MV Rubin +0.11; MV Heljanko +0.10"
+2026-12-30,2701582,SaiPa,Lukko,0.538485,0.417693,0.353516,0.22879,0.533004,"Poissa: Lukko – Lenni Hämäläinen, Santeri Virtanen; MV Grigals -0.17; MV Raanta +0.01"
+2026-12-30,2701583,TPS,HPK,0.52712,0.38487,0.379899,0.235231,0.503426,"Puuttuu kokoonpanosta: TPS – Oliver Lauridsen, Veli-Matti Savinainen, Vili Munkki · HPK – Oliver Kopiloff; MV Ruusu -0.20; MV Saarinen +0.13"
